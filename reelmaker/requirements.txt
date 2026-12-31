@@ -1,0 +1,8 @@
+gradio
+requests
+edge-tts
+imageio-ffmpeg
+python-dotenv
+mutagen
+pillow>=10.1
+gtts

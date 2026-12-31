@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="reels-token" content="__TOKEN__">
+  <title>Reels Creator</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header><h1>Reels Creator</h1></header>
+  <main>
+    <section id="new" aria-labelledby="new-title">
+      <h2 id="new-title">New reel</h2>
+      <form id="form">
+        <label for="concept">What should the reel explain?</label>
+        <textarea id="concept" rows="3" maxlength="1000" required
+          placeholder="How passkeys replace passwords"></textarea>
+        <div class="row">
+          <label>Language
+            <select id="language">
+              <option value="en-IN">English (Indian accent)</option>
+              <option value="en-US">English (US accent)</option>
+              <option value="hinglish">Hinglish</option>
+              <option value="hi-IN">Hindi</option>
+            </select>
+          </label>
+          <label>Visuals
+            <select id="visuals">
+              <option value="mix">4 video clips and 7 pictures</option>
+              <option value="images">Pictures only (fastest)</option>
+              <option value="video">Video clips only (slowest)</option>
+            </select>
+          </label>
+        </div>
+        <div class="actions">
+          <button class="primary" type="submit">Write script</button>
+          <span class="muted">You review the script before the reel is made.</span>
+        </div>
+        <p id="form-error" class="error" role="alert" hidden></p>
+      </form>
+      <div class="ideas-head">
+        <h3>Ideas for today</h3>
+        <button id="refresh" type="button" class="quiet">New ideas</button>
+      </div>
+      <div id="ideas" aria-live="polite"></div>
+    </section>
+    <section id="current" aria-live="polite" hidden></section>
+    <section aria-labelledby="library-title">
+      <h2 id="library-title">Your reels</h2>
+      <div id="library"></div>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

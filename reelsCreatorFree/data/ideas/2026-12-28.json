@@ -1,0 +1,27 @@
+[
+  {
+    "concept": "How DNS propagation works across different servers",
+    "domain": "the web",
+    "hook": "Understanding why you can't see your new website immediately after updating your domain settings."
+  },
+  {
+    "concept": "How Salting prevents Rainbow Table attacks",
+    "domain": "cybersecurity",
+    "hook": "Learn how adding random data to passwords makes them much harder for hackers to crack."
+  },
+  {
+    "concept": "Difference between Pass by Value and Reference",
+    "domain": "programming",
+    "hook": "Knowing this prevents common bugs where changing one variable unexpectedly modifies another one."
+  },
+  {
+    "concept": "How the CAP Theorem limits database choices",
+    "domain": "cloud and distributed systems",
+    "hook": "This explains why you cannot have perfect consistency and availability during a network partition."
+  },
+  {
+    "concept": "How Branch Prediction improves CPU speed",
+    "domain": "chips and hardware",
+    "hook": "See how your processor guesses the next instruction to keep the pipeline moving faster."
+  }
+]

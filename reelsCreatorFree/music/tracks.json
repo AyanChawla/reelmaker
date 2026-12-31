@@ -1,0 +1,6 @@
+{
+  "curious": {"file": "curious.mp3", "mood": "light and curious, for everyday \"how does that work\" topics"},
+  "focused": {"file": "focused.mp3", "mood": "calm and focused, for programming, data and databases"},
+  "futuristic": {"file": "futuristic.mp3", "mood": "sleek and futuristic, for AI, chips and robotics"},
+  "tense": {"file": "tense.mp3", "mood": "quietly tense, for hacking, security and outages"}
+}

@@ -1,0 +1,219 @@
+[
+  {
+    "name": "sd-master-75c49f8-bin-win-cuda12-x64.zip",
+    "what": "Image and video engine",
+    "for": [
+      "windows-nvidia"
+    ],
+    "dest": "sd",
+    "size": 526351014,
+    "sha256": "3065bcd397b47994c752c4dc51625befc6977fb80ea4bb4a06a888228bffed67",
+    "url": "https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1339-75c49f8/sd-master-75c49f8-bin-win-cuda12-x64.zip"
+  },
+  {
+    "name": "cudart-sd-bin-win-cu12-x64.zip",
+    "what": "Graphics card support for images and video",
+    "for": [
+      "windows-nvidia"
+    ],
+    "dest": "sd",
+    "size": 563452046,
+    "sha256": "fe20366827d357c00797eebb58244dddab7fd9a348d70090c3871004c320f38d",
+    "url": "https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1339-75c49f8/cudart-sd-bin-win-cu12-x64.zip"
+  },
+  {
+    "name": "sd-master-75c49f8-bin-win-cpu-x64.zip",
+    "what": "Image and video engine",
+    "for": [
+      "windows-cpu"
+    ],
+    "dest": "sd",
+    "size": 21081685,
+    "sha256": "7e7fce3e20fe49ae822219771f47fd70ca797c6f50d63825a608944448a7e2d9",
+    "url": "https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1339-75c49f8/sd-master-75c49f8-bin-win-cpu-x64.zip"
+  },
+  {
+    "name": "sd-master-75c49f8-bin-Linux-Ubuntu-24.04-x86_64.zip",
+    "what": "Image and video engine",
+    "for": [
+      "linux"
+    ],
+    "dest": "sd",
+    "size": 35501937,
+    "sha256": "cdae08920db83e1ad5ea5cfc3c2ebb83b62640142a4b0344e4bf60ce8cce12c3",
+    "url": "https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1339-75c49f8/sd-master-75c49f8-bin-Linux-Ubuntu-24.04-x86_64.zip"
+  },
+  {
+    "name": "llama-b13729-bin-win-cuda-12.4-x64.zip",
+    "what": "Script engine",
+    "for": [
+      "windows-nvidia"
+    ],
+    "dest": "llama",
+    "size": 392404379,
+    "sha256": "26377c007dbbbff7406965080f86945ebed141435567a11467a517468c1f29f3",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13729/llama-b13729-bin-win-cuda-12.4-x64.zip"
+  },
+  {
+    "name": "cudart-llama-bin-win-cuda-12.4-x64.zip",
+    "what": "Graphics card support for scripts",
+    "for": [
+      "windows-nvidia"
+    ],
+    "dest": "llama",
+    "size": 391443627,
+    "sha256": "8c79a9b226de4b3cacfd1f83d24f962d0773be79f1e7b75c6af4ded7e32ae1d6",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13729/cudart-llama-bin-win-cuda-12.4-x64.zip"
+  },
+  {
+    "name": "llama-b13729-bin-win-cpu-x64.zip",
+    "what": "Script engine",
+    "for": [
+      "windows-cpu"
+    ],
+    "dest": "llama",
+    "size": 27791543,
+    "sha256": "3b6294cce190079e62d8d331557991d0ce88108451f1d34b4b187679eb6e1f4a",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13729/llama-b13729-bin-win-cpu-x64.zip"
+  },
+  {
+    "name": "llama-b13729-bin-ubuntu-x64.tar.gz",
+    "what": "Script engine",
+    "for": [
+      "linux"
+    ],
+    "dest": "llama",
+    "size": 24831894,
+    "sha256": "13beb4f4e63e957da0488131eaf19358097f2870ecb690e42eac845575c65d9e",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13729/llama-b13729-bin-ubuntu-x64.tar.gz"
+  },
+  {
+    "name": "ffmpeg-9.1-essentials_build.zip",
+    "what": "Video editor (ffmpeg)",
+    "for": [
+      "windows-nvidia",
+      "windows-cpu"
+    ],
+    "dest": "ffmpeg",
+    "size": 119467219,
+    "sha256": "b9bbbb3acece000cbeec994f856649354e52c773807841e78908374b24d658fd",
+    "url": "https://github.com/GyanD/codexffmpeg/releases/download/9.1/ffmpeg-9.1-essentials_build.zip"
+  },
+  {
+    "name": "kokoro-v1.0.onnx",
+    "what": "Voice model (Kokoro)",
+    "for": [
+      "windows-nvidia",
+      "windows-cpu",
+      "linux"
+    ],
+    "dest": "models",
+    "size": 325505369,
+    "sha256": "beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a",
+    "url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/kokoro-v1.0.onnx"
+  },
+  {
+    "name": "voices-v1.0.bin",
+    "what": "Voices",
+    "for": [
+      "windows-nvidia",
+      "windows-cpu",
+      "linux"
+    ],
+    "dest": "models",
+    "size": 28214398,
+    "sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+    "url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/voices-v1.0.bin"
+  },
+  {
+    "name": "gemma-4-12b-it-qat-q4_0.gguf",
+    "what": "Script model (Gemma 4 12B)",
+    "for": [
+      "windows-nvidia",
+      "windows-cpu",
+      "linux"
+    ],
+    "dest": "models",
+    "size": 6975879296,
+    "sha256": "93567e57a8fe10b23569b9d9ec38cd005deedf71e29477c421a4b83f418a538b",
+    "url": "https://huggingface.co/google/gemma-4-12B-it-qat-q4_0-gguf/resolve/29d097773436b69ff9feafd636ab4cf873786537/gemma-4-12b-it-qat-q4_0.gguf"
+  },
+  {
+    "name": "z_image_turbo-Q6_K.gguf",
+    "what": "Image model (Z-Image Turbo)",
+    "for": [
+      "windows-nvidia",
+      "windows-cpu",
+      "linux"
+    ],
+    "dest": "models",
+    "size": 5263239104,
+    "sha256": "319f627beac8059b7546f36a7b4d5097b7f4ee6a1fc37585d0f75ca1d12d01af",
+    "url": "https://huggingface.co/leejet/Z-Image-Turbo-GGUF/resolve/c61c0e422dc8b541b7548cf33a4ef8302b0f8085/z_image_turbo-Q6_K.gguf"
+  },
+  {
+    "name": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+    "what": "Image model, text part (Qwen3 4B)",
+    "for": [
+      "windows-nvidia",
+      "windows-cpu",
+      "linux"
+    ],
+    "dest": "models",
+    "size": 2497281120,
+    "sha256": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+    "url": "https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF/resolve/a06e946bb6b655725eafa393f4a9745d460374c9/Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+  },
+  {
+    "name": "ae.safetensors",
+    "what": "Image model, decoder",
+    "for": [
+      "windows-nvidia",
+      "windows-cpu",
+      "linux"
+    ],
+    "dest": "models",
+    "size": 335304388,
+    "sha256": "afc8e28272cd15db3919bacdb6918ce9c1ed22e96cb12c4d5ed0fba823529e38",
+    "url": "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/vae/ae.safetensors"
+  },
+  {
+    "name": "Wan2_2-TI2V-5B-Turbo-Q8_0.gguf",
+    "what": "Video model (Wan 2.2 5B Turbo)",
+    "for": [
+      "windows-nvidia",
+      "windows-cpu",
+      "linux"
+    ],
+    "dest": "models",
+    "size": 5404990176,
+    "sha256": "b4d7d1888d5ec2c29046cc443239faad99614cd3d356c61d8192fcac5f4c98fc",
+    "url": "https://huggingface.co/hum-ma/Wan2.2-TI2V-5B-Turbo-GGUF/resolve/9873ba175b4b204a81f4a43c9644e6c385ee4459/Wan2_2-TI2V-5B-Turbo-Q8_0.gguf"
+  },
+  {
+    "name": "umt5-xxl-encoder-Q8_0.gguf",
+    "what": "Video model, text part (UMT5)",
+    "for": [
+      "windows-nvidia",
+      "windows-cpu",
+      "linux"
+    ],
+    "dest": "models",
+    "size": 6043068256,
+    "sha256": "2521d4de0bf9e1cc6549866463ceae85e4ec3239bc6063f7488810be39033bbc",
+    "url": "https://huggingface.co/city96/umt5-xxl-encoder-gguf/resolve/b535255bee98c2b0a59ea7c0ae2dcd0c6657b3b7/umt5-xxl-encoder-Q8_0.gguf"
+  },
+  {
+    "name": "taew2_2.safetensors",
+    "what": "Video model, decoder",
+    "for": [
+      "windows-nvidia",
+      "windows-cpu",
+      "linux"
+    ],
+    "dest": "models",
+    "size": 22848048,
+    "sha256": "b84609b2a133d48434bd9636bfcb44bf05168dc436e2d3cecf26256faa1f5325",
+    "url": "https://raw.githubusercontent.com/madebyollin/taehv/9055eee0391548d1787938d040a161cbe396bf98/safetensors/taew2_2.safetensors"
+  }
+]
