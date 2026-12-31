@@ -1,0 +1,1 @@
+Ever wondered why adding an index makes your database faster for reads but slower for writes? 🚀🐢 Here's the simple logic using a library analogy. Save this for your next interview! #TechExplained #Databases #BackendDev #Hinglish #Coding #SQL #BTree #DatabaseDesign

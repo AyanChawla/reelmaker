@@ -1,0 +1,3 @@
+Ever wondered why your new website takes time to go live? It is all thanks to a process called DNS propagation. Here is how the internet updates its phonebook!
+
+#technology #dns #webdevelopment #internet #coding #techexplained #howitworks

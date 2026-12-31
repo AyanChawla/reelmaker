@@ -1,0 +1,109 @@
+{
+  "title": "Why Your Website Isn't Live Yet",
+  "look": "Minimalist 3D animation, soft pastel colors, studio lighting, medium shot",
+  "scenes": [
+    {
+      "narration": "You just updated your website domain and it is not showing up yet. Why is the internet being so slow?",
+      "on_screen_text": "Where is my site?",
+      "visual_type": "video",
+      "picture": "A person holding a smartphone looking confused at a blank screen in a clean living room. A large floating question mark is above them.",
+      "motion": "The camera zooms in slowly on the phone while the question mark pulses gently in the air."
+    },
+    {
+      "narration": "Computers use the Domain Name System, or DNS, to find each other. It acts like a giant global phonebook.",
+      "on_screen_text": "The Internet's Phonebook",
+      "visual_type": "image",
+      "picture": "A massive, glowing digital phonebook sitting on a pedestal in the middle of a white void. The words \"DNS\" are on the cover.",
+      "motion": "No motion."
+    },
+    {
+      "narration": "Think of the internet as a library with millions of books. Your website is a specific book in a huge room.",
+      "on_screen_text": "The Library Map",
+      "visual_type": "image",
+      "picture": "A vast library with endless rows of shelves stretching into the distance. The shelves are neatly organized with colorful books.",
+      "motion": "No motion."
+    },
+    {
+      "narration": "Instead of one big desk, the library has many local librarians. These are called name servers that hold copies of the records.",
+      "on_screen_text": "The Local Librarian",
+      "visual_type": "image",
+      "picture": "A friendly librarian standing behind a small wooden desk with a stack of books. A small sign says \"Local Record\".",
+      "motion": "No motion."
+    },
+    {
+      "narration": "When you change your domain, you are telling the head office to update the records. This is the first step.",
+      "on_screen_text": "Updating the Record",
+      "visual_type": "image",
+      "picture": "A hand holding a pen is writing a new name into a large master ledger book on a high desk.",
+      "motion": "No motion."
+    },
+    {
+      "narration": "The head office then sends out a delivery truck to every local librarian. This process is called DNS propagation.",
+      "on_screen_text": "The Delivery Truck",
+      "visual_type": "video",
+      "picture": "A small delivery truck driving along a glowing white road towards several different library buildings in the distance.",
+      "motion": "The truck moves forward smoothly across the screen while the camera follows from behind."
+    },
+    {
+      "narration": "The truck cannot reach every single librarian at the exact same second. It takes time to travel across the globe.",
+      "on_screen_text": "The Slow Journey",
+      "visual_type": "image",
+      "picture": "A map of the world with several small trucks moving slowly along different paths between continents.",
+      "motion": "No motion."
+    },
+    {
+      "narration": "When a user types your name, their computer asks the nearest librarian. Some librarians have the new info already.",
+      "on_screen_text": "Checking the Record",
+      "visual_type": "image",
+      "picture": "A person asking a librarian for a book. The librarian points to a book on the shelf.",
+      "motion": "No motion."
+    },
+    {
+      "narration": "But some librarians still have the old records because the delivery truck has not arrived there yet.",
+      "on_screen_text": "Old Information",
+      "visual_type": "image",
+      "picture": "Another librarian pointing to a different, older book on a shelf while looking confused.",
+      "motion": "No motion."
+    },
+    {
+      "narration": "This is why you see your site on some phones but not others. The system is slowly syncing everywhere.",
+      "on_screen_text": "Waiting for Sync",
+      "visual_type": "image",
+      "picture": "A split screen showing two phones. One shows a website and the other shows an error page.",
+      "motion": "No motion."
+    },
+    {
+      "narration": "DNS propagation ensures the internet stays stable and distributed. Just give it a few hours to finish syncing.",
+      "on_screen_text": "Patience is Key",
+      "visual_type": "video",
+      "picture": "A clock face with hands spinning quickly, transitioning into a glowing green check mark in the center.",
+      "motion": "The clock hands spin and the check mark appears with a soft glow effect."
+    }
+  ],
+  "music": "curious",
+  "caption": "Ever wondered why your new website takes time to go live? It is all thanks to a process called DNS propagation. Here is how the internet updates its phonebook!",
+  "hashtags": [
+    "#technology",
+    "#dns",
+    "#webdevelopment",
+    "#internet",
+    "#coding",
+    "#techexplained",
+    "#howitworks"
+  ],
+  "concept": "How DNS propagation works across different servers. Understanding why you can't see your new website immediately after updating your domain settings.",
+  "sources": [
+    {
+      "title": "Wikipedia: Domain Name System",
+      "url": "https://en.wikipedia.org/wiki/Domain_Name_System"
+    },
+    {
+      "title": "Wikipedia: DNS management software",
+      "url": "https://en.wikipedia.org/wiki/DNS_management_software"
+    },
+    {
+      "title": "Wikipedia: Windows Server 2016",
+      "url": "https://en.wikipedia.org/wiki/Windows_Server_2016"
+    }
+  ]
+}

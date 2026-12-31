@@ -33,8 +33,6 @@ dist/
 Thumbs.db
 
 # Generated reel assets and runtime data
-reels/
-dreels/
 **/data/work/
 **/data/logs/
 

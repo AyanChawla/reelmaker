@@ -1,0 +1,78 @@
+{
+  "title": "Is Voice Real or Fake? Check This!",
+  "post_caption": "Is it your boss or a deepfake? Here is how to spot digital fraud. 🕵️‍♂️ #TechTips #Deepfake #CyberSecurity #Hinglish",
+  "scenes": [
+    {
+      "voice": "अपने बॉस की आवाज़ सुनकर पैसे भेज दिए? समझ बाँटे से पहले रुक जाइए।",
+      "caption": "Apne boss ki awaaz sunkar paise bhej diye? Samjh band se pehle ruk jaiye.",
+      "visual": "text",
+      "query": "Warning: Deepfake Voice Scam Check"
+    },
+    {
+      "voice": "डीप फेक technology अब सिर्फ चेहरे नहीं, voice भी बना सकती है।",
+      "caption": "Deepfake technology ab sirf chehre nahi, voice bhi bana sakti hai.",
+      "visual": "ai",
+      "query": "glitching audio waveform morphing into human face"
+    },
+    {
+      "voice": "सबसे पहला red flag, call suddenly आई बिना प्लानिंग के।",
+      "caption": "Sabse pehla red flag, call suddenly aayi bina planning ke.",
+      "visual": "text",
+      "query": "Red Flag 1: Sudden Unexpected Call"
+    },
+    {
+      "voice": "दूसरा, अगर caller urgent pressure daalta hai, तो trust मत कीजिए।",
+      "caption": "Dusra, agar caller urgent pressure daalta hai, toh trust mat kariye.",
+      "visual": "stock",
+      "query": "stressful person answering phone"
+    },
+    {
+      "voice": "तीसरा, original number check कीजिए। Deepfake usually unknown number se call karta hai।",
+      "caption": "Teesra, original number check kijiye. Deepfake usually unknown number se call karta hai.",
+      "visual": "text",
+      "query": "Red Flag 3: Verify Unknown Number"
+    },
+    {
+      "voice": "call cut करके, official number par back call कीजिए।",
+      "caption": "Call cut karke, official number par back call kijiye.",
+      "visual": "stock",
+      "query": "person checking phone contact list"
+    },
+    {
+      "voice": "अगर आवाज़ में robotic echo है, तो tech issue हो सकता है।",
+      "caption": "Agar aawaz mein robotic echo hai, toh tech issue ho sakta hai.",
+      "visual": "ai",
+      "query": "abstract sound waves with digital artifacts and glitches"
+    },
+    {
+      "voice": "दुसरा person की background noise अचानक बदल रही है, तो suspicious hai।",
+      "caption": "Doosra person ki background noise achanak badal rahi hai, toh suspicious hai.",
+      "visual": "stock",
+      "query": "confused person listening to phone"
+    },
+    {
+      "voice": "किसी unique question का answer माँगें जिसका answer सिर्फ वास्तविक मुंह जानता।",
+      "caption": "Kisi unique question ka answer maangein jiska answer sirf vastavik munh janta.",
+      "visual": "text",
+      "query": "Tip: Ask Personal Verification Question"
+    },
+    {
+      "voice": "हमेशा OTP या private data share करने से बचें, भले ही आवाज़ मेल खाए।",
+      "caption": "Hamesha OTP ya private data share karne se bachen, bhale hi awaaz mel khaye.",
+      "visual": "text",
+      "query": "Never Share OTP Or Private Data"
+    },
+    {
+      "voice": "संदेह हो तो instant alert भेजें trusted team members को।",
+      "caption": "Sandesh ho toh instant alert bhejen trusted team members ko.",
+      "visual": "stock",
+      "query": "person texting on mobile phone"
+    },
+    {
+      "voice": "अगर यॉगी लगती है, तो follow करें और ज़्यादा दीप फेक गिफ्ट देकर।",
+      "caption": "Agar yogi lagti hai, toh follow karen aur zyada deepfake gift dekar.",
+      "visual": "stock",
+      "query": "smiling person pointing at camera"
+    }
+  ]
+}

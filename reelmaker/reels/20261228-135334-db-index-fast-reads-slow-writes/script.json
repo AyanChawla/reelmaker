@@ -1,0 +1,90 @@
+{
+  "title": "DB Index: Fast Reads, Slow Writes?",
+  "post_caption": "Ever wondered why adding an index makes your database faster for reads but slower for writes? 🚀🐢 Here's the simple logic using a library analogy. Save this for your next interview! #TechExplained #Databases #BackendDev #Hinglish #Coding #SQL #BTree #DatabaseDesign",
+  "scenes": [
+    {
+      "voice": "Database index laane se reads fast ho jaate hain, lekin writes slow. Kaise?",
+      "caption": "Database index laane se reads fast ho jaate hain, lekin writes slow. Kaise?",
+      "visual": "ai",
+      "query": "Split screen, left side lightning bolt fast, right side tortoise slow, dark tech background"
+    },
+    {
+      "voice": "Imagine a library. Without an index, finding a book means walking rack by rack.",
+      "caption": "Imagine a library. Without an index, finding a book means walking rack by rack.",
+      "visual": "ai",
+      "query": "Person manually searching through messy disorganized bookshelves in a library, dusty lights"
+    },
+    {
+      "voice": "This is a full table scan. Time lagta hai proportionally to how many rows exist.",
+      "caption": "This is a full table scan. Time lagta hai proportionally to how many rows exist.",
+      "visual": "text",
+      "query": "Full Table Scan: O(N) Cost"
+    },
+    {
+      "voice": "Now add an index. It is like a card catalog pointing to exact shelf location.",
+      "caption": "Now add an index. It is like a card catalog pointing to exact shelf location.",
+      "visual": "ai",
+      "query": "Open card catalog drawer with neatly organized index cards, clean lighting"
+    },
+    {
+      "voice": "Now to read, you follow the pointer. Direct jump. No need to check everything.",
+      "caption": "Now to read, you follow the pointer. Direct jump. No need to check everything.",
+      "visual": "ai",
+      "query": "Abstract arrow jumping directly to a glowing target on a map, digital style"
+    },
+    {
+      "voice": "This is B-Tree search. Time becomes logarithmic. Thousands of rows, barely any delay.",
+      "caption": "This is B-Tree search. Time becomes logarithmic. Thousands of rows, barely any delay.",
+      "visual": "text",
+      "query": "B-Tree Index: O(log N) Cost"
+    },
+    {
+      "voice": "But here is the catch. When you write new data, you must update the main table.",
+      "caption": "But here is the catch. When you write new data, you must update the main table.",
+      "visual": "ai",
+      "query": "Hand writing a new data point on a large whiteboard, marker in hand"
+    },
+    {
+      "voice": "And also, you must insert that new record into the index tree itself.",
+      "caption": "And also, you must insert that new record into the index tree itself.",
+      "visual": "ai",
+      "query": "Placing a new card into a specific slot in a busy filing system shelf"
+    },
+    {
+      "voice": "If the index is large, this extra write operation becomes expensive and slow.",
+      "caption": "If the index is large, this extra write operation becomes expensive and slow.",
+      "visual": "ai",
+      "query": "Heavy burden of stacked weight on a worker's back, symbolic of overhead"
+    },
+    {
+      "voice": "Think of it like updating a phone contact. You add the name in your app...",
+      "caption": "Think of it like updating a phone contact. You add the name in your app...",
+      "visual": "ai",
+      "query": "Smartphone screen showing contact list, thumb typing a new name"
+    },
+    {
+      "voice": "...but also in the cloud sync, and maybe a backup note. Every write is double work.",
+      "caption": "...but also in the cloud sync, and maybe a backup note. Every write is double work.",
+      "visual": "ai",
+      "query": "Multiple arrows branching out from one central point, representing duplicate data writes"
+    },
+    {
+      "voice": "So, use indexes smartly. Critical read columns only. Do not index every single column.",
+      "caption": "So, use indexes smartly. Critical read columns only. Do not index every single column.",
+      "visual": "text",
+      "query": "Rule: Index only frequently queried columns"
+    },
+    {
+      "voice": "Balancing read speed and write speed is the key to high-performance databases.",
+      "caption": "Balancing read speed and write speed is the key to high-performance databases.",
+      "visual": "ai",
+      "query": "Balanced scale with a fast clock and a slow clock, perfect equilibrium"
+    },
+    {
+      "voice": "Follow for more simple tech hacks in Hinglish. Let's build better systems together.",
+      "caption": "Follow for more simple tech hacks in Hinglish. Let's build better systems together.",
+      "visual": "text",
+      "query": "Follow us for more Tech Hacks"
+    }
+  ]
+}
